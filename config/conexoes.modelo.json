@@ -1,0 +1,21 @@
+{
+  "source": {
+    "user": "leitor_origem",
+    "host": "oracle-origem.exemplo",
+    "port": 1521,
+    "service_name": "ORIGEM",
+    "schema": "ESQUEMA"
+  },
+  "target": {
+    "user": "leitor_destino",
+    "host": "oracle-destino.exemplo",
+    "port": 1521,
+    "service_name": "DESTINO",
+    "schema": "ESQUEMA"
+  },
+  "oracle_mode": "thin",
+  "oracle_authentication": "password",
+  "workbook": "identificadores.xlsx",
+  "workbook_sheet": "Identificadores",
+  "output_directory": "../saida"
+}

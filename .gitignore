@@ -1,0 +1,5 @@
+.idea/
+config/conexoes.json
+target/
+saida/
+*.exemplo.json
